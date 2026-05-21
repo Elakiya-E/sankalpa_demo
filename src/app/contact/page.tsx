@@ -25,10 +25,10 @@ export default async function ContactPage() {
 
     return (
         <>
-            <section className="section section-bg-sand" style={{ paddingTop: 'calc(var(--spacing-xxl) + 40px)' }}>
+            <section className="section gradient-sunrise paper-texture" style={{ paddingTop: '5rem' }}>
                 <div className="container text-center" style={{ maxWidth: '800px' }}>
-                    <h1 className="mb-4">Get in Touch</h1>
-                    <p style={{ fontSize: '1.25rem' }}>The first step toward healing is often the hardest. We are here to make it as gentle and supportive as possible.</p>
+                    <h1 className="mb-4 font-serif" style={{ color: 'var(--deep-brown)' }}>Get in Touch</h1>
+                    <p style={{ fontSize: '1.25rem', color: 'var(--soft-charcoal)' }}>The first step toward healing is often the hardest. We are here to make it as gentle and supportive as possible.</p>
                 </div>
             </section>
 
@@ -37,41 +37,41 @@ export default async function ContactPage() {
                     <div className="grid grid-cols-2 gap-12">
                         {/* Contact Information */}
                         <div>
-                            <h2 className="mb-8">Contact Information</h2>
+                            <h2 className="mb-8 font-serif" style={{ color: 'var(--deep-brown)' }}>Contact Information</h2>
                             <div className="flex" style={{ flexDirection: 'column', gap: '2rem' }}>
                                 <div className="flex gap-4">
-                                    <div style={{ width: '48px', height: '48px', borderRadius: '12px', backgroundColor: 'var(--warm-cream)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                                        <Mail color="var(--eucalyptus-green)" size={20} />
+                                    <div style={{ width: '48px', height: '48px', borderRadius: '12px', backgroundColor: 'var(--surface-ivory)', display: 'flex', alignItems: 'center', justifyContent: 'center', border: '1px solid var(--paper-beige)' }}>
+                                        <Mail color="var(--dusty-olive)" size={20} />
                                     </div>
                                     <div>
-                                        <h4 style={{ marginBottom: '0.25rem' }}>Email</h4>
+                                        <h4 style={{ marginBottom: '0.25rem', color: 'var(--deep-brown)' }}>Email</h4>
                                         <p style={{ fontSize: '1rem', color: 'var(--soft-charcoal)' }}>{contact.email}</p>
                                     </div>
                                 </div>
 
                                 <div className="flex gap-4">
-                                    <div style={{ width: '48px', height: '48px', borderRadius: '12px', backgroundColor: 'var(--warm-cream)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                                        <Phone color="var(--eucalyptus-green)" size={20} />
+                                    <div style={{ width: '48px', height: '48px', borderRadius: '12px', backgroundColor: 'var(--surface-ivory)', display: 'flex', alignItems: 'center', justifyContent: 'center', border: '1px solid var(--paper-beige)' }}>
+                                        <Phone color="var(--dusty-olive)" size={20} />
                                     </div>
                                     <div>
-                                        <h4 style={{ marginBottom: '0.25rem' }}>Phone</h4>
+                                        <h4 style={{ marginBottom: '0.25rem', color: 'var(--deep-brown)' }}>Phone</h4>
                                         <p style={{ fontSize: '1rem', color: 'var(--soft-charcoal)' }}>{contact.phone}</p>
                                     </div>
                                 </div>
 
                                 <div className="flex gap-4">
-                                    <div style={{ width: '48px', height: '48px', borderRadius: '12px', backgroundColor: 'var(--warm-cream)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                                        <MapPin color="var(--eucalyptus-green)" size={20} />
+                                    <div style={{ width: '48px', height: '48px', borderRadius: '12px', backgroundColor: 'var(--surface-ivory)', display: 'flex', alignItems: 'center', justifyContent: 'center', border: '1px solid var(--paper-beige)' }}>
+                                        <MapPin color="var(--dusty-olive)" size={20} />
                                     </div>
                                     <div>
-                                        <h4 style={{ marginBottom: '0.25rem' }}>Location</h4>
+                                        <h4 style={{ marginBottom: '0.25rem', color: 'var(--deep-brown)' }}>Location</h4>
                                         <p style={{ fontSize: '1rem', color: 'var(--soft-charcoal)', whiteSpace: 'pre-line' }}>{contact.address}</p>
                                     </div>
                                 </div>
 
                                 <div className="flex gap-4">
-                                    <div style={{ width: '48px', height: '48px', borderRadius: '12px', backgroundColor: 'var(--warm-cream)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                                        <Clock color="var(--eucalyptus-green)" size={20} />
+                                    <div style={{ width: '48px', height: '48px', borderRadius: '12px', backgroundColor: 'var(--surface-ivory)', display: 'flex', alignItems: 'center', justifyContent: 'center', border: '1px solid var(--paper-beige)' }}>
+                                        <Clock color="var(--dusty-olive)" size={20} />
                                     </div>
                                     <div>
                                         <h4 style={{ marginBottom: '0.25rem' }}>Office Hours</h4>
@@ -88,10 +88,10 @@ export default async function ContactPage() {
                             <div style={{
                                 marginTop: '3rem',
                                 aspectRatio: '16/9',
-                                backgroundColor: 'var(--warm-cream)',
+                                backgroundColor: 'var(--surface-sand)',
                                 borderRadius: '16px',
                                 overflow: 'hidden',
-                                border: '1px solid rgba(0,0,0,0.05)',
+                                border: '1px solid var(--paper-beige)',
                                 boxShadow: 'var(--shadow-sm)'
                             }}>
                                 <iframe

@@ -48,24 +48,24 @@ export default async function FAQPage() {
 
     return (
         <>
-            <section className="section section-bg-sand" style={{ paddingTop: 'calc(var(--spacing-xxl) + 40px)' }}>
+            <section className="section gradient-soft-ink paper-texture" style={{ paddingTop: '5rem', backgroundColor: 'var(--surface-sand)' }}>
                 <div className="container text-center" style={{ maxWidth: '800px' }}>
-                    <h1 className="mb-4">Common Questions</h1>
-                    <p style={{ fontSize: '1.25rem' }}>We understand that starting therapy can raise many questions. Here are answers to some of the ones we hear most often.</p>
+                    <h1 className="mb-4 font-serif" style={{ color: 'var(--deep-brown)' }}>Common Questions</h1>
+                    <p style={{ fontSize: '1.25rem', color: 'var(--soft-charcoal)' }}>We understand that starting therapy can raise many questions. Here are answers to some of the ones we hear most often.</p>
                 </div>
             </section>
 
-            <section className="section section-bg-white">
+            <section className="section bg-color">
                 <div className="container" style={{ maxWidth: '900px' }}>
                     <div className="flex" style={{ flexDirection: 'column', gap: '1.5rem' }}>
                         {faqs.map((faq: any, i: number) => (
-                            <details key={faq._id} className="card" style={{ padding: '0', cursor: 'pointer', overflow: 'hidden' }}>
+                            <details key={faq._id} className="card" style={{ padding: '0', cursor: 'pointer', overflow: 'hidden', backgroundColor: 'var(--surface-ivory)', borderColor: 'var(--paper-beige)' }}>
                                 <summary className="flex items-center justify-between" style={{ padding: '2rem', listStyle: 'none' }}>
-                                    <h3 style={{ fontSize: '1.25rem', marginBottom: 0 }}>{faq.question}</h3>
-                                    <ChevronDown color="var(--eucalyptus-green)" />
+                                    <h3 style={{ fontSize: '1.25rem', marginBottom: 0, color: 'var(--deep-brown)' }}>{faq.question}</h3>
+                                    <ChevronDown color="var(--dusty-olive)" />
                                 </summary>
-                                <div style={{ padding: '0 2rem 2rem 2rem', color: '#5A5A5A' }}>
-                                    <p style={{ marginBottom: 0, borderTop: '1px solid var(--warm-cream)', paddingTop: '1.5rem' }}>{faq.answer}</p>
+                                <div style={{ padding: '0 2rem 2rem 2rem', color: 'var(--soft-charcoal)' }}>
+                                    <p style={{ marginBottom: 0, borderTop: '1px solid var(--paper-beige)', paddingTop: '1.5rem' }}>{faq.answer}</p>
                                 </div>
                             </details>
                         ))}
@@ -73,10 +73,10 @@ export default async function FAQPage() {
                 </div>
             </section>
 
-            <section className="section bg-color text-center">
+            <section className="section section-bg-sand text-center paper-texture">
                 <div className="container" style={{ maxWidth: '700px' }}>
-                    <h2 className="mb-4">Still have questions?</h2>
-                    <p className="mb-8">We are happy to provide more information. Feel free to reach out directly through our contact page.</p>
+                    <h2 className="mb-4 font-serif" style={{ color: 'var(--deep-brown)' }}>Still have questions?</h2>
+                    <p className="mb-8" style={{ color: 'var(--soft-charcoal)' }}>We are happy to provide more information. Feel free to reach out directly through our contact page.</p>
                     <a href="/contact" className="btn btn-primary">Reach Out to Us</a>
                 </div>
             </section>
