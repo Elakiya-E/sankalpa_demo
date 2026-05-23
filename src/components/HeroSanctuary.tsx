@@ -1,4 +1,5 @@
-import Link from 'next/link';
+// Using standard anchor tags for navigation
+
 
 /* ═══════════════════════════════════════════════════════════════════
    HeroSanctuary — "A Digital Healing Sanctuary"
@@ -57,9 +58,10 @@ interface HeroSanctuaryProps {
     titleHighlight: string;
     titleSuffix: string;
     subtitle: string;
-    ctaText: string;
-    secondaryCtaText: string;
+    ctaText?: string;
+    secondaryCtaText?: string;
 }
+
 
 // ── Styles ──────────────────────────────────────────────────────
 
@@ -71,13 +73,16 @@ const heroStyles = `
 /* ── Base ── */
 .sh {
   position: relative;
-  min-height: clamp(550px, 85vh, 800px);
+  /* Reduced height for a tighter hero section */
+  min-height: clamp(400px, 70vh, 600px);
   overflow: hidden;
   display: flex;
   align-items: center;
   background: #F7F2EA;
-  padding: 2.5rem 0 3rem;
+  /* Slightly less top and bottom padding */
+  padding: 2rem 0 1rem;
 }
+
 .sh::before {
   content: '';
   position: absolute;
@@ -97,11 +102,11 @@ const heroStyles = `
 .sh-bg-image {
   position: absolute;
   inset: 0;
-  background-image: url('/images/home.png');
+  background-image: url('/images/san.png');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  opacity: 0.85; /* Slightly lighter for breathability */
+  opacity: 0.4;
   z-index: 1;
   pointer-events: none;
 }
@@ -110,11 +115,11 @@ const heroStyles = `
   inset: 0;
   background: linear-gradient(
     to right,
-    rgba(247, 242, 234, 0.85) 0%, /* Darker on left to ensure text remains readable */
-    rgba(247, 242, 234, 0.3) 50%,
-    rgba(247, 242, 234, 0.05) 100%
+    rgba(247, 242, 234, 0.25) 0%,
+    rgba(247, 242, 234, 0.1) 50%,
+    rgba(247, 242, 234, 0.02) 100%
   );
-  backdrop-filter: blur(2px); /* Significantly reduced blur to highlight image */
+  backdrop-filter: blur(2px);
   z-index: 2;
   pointer-events: none;
 }
@@ -198,9 +203,10 @@ const heroStyles = `
   padding: 0 clamp(1.5rem, 5vw, 3rem);
   display: grid;
   grid-template-columns: 1.2fr 0.8fr;
-  gap: clamp(1.5rem, 3vw, 3rem);
+  gap: clamp(0.5rem, 2vw, 2rem);
   align-items: center;
 }
+
 
 /* ── Editorial Column ── */
 .sh-editorial { position: relative; z-index: 2; }
@@ -243,7 +249,7 @@ const heroStyles = `
 .sh-title__w--1 {
   font-size: clamp(2.8rem, 7vw, 5.5rem);
   font-weight: 300;
-  color: #4B3425;
+  color: #35281F; /* Darker for better contrast */
   letter-spacing: -0.02em;
   animation: sh-up 1.5s cubic-bezier(0.16, 1, 0.3, 1) 0.5s both;
 }
@@ -278,7 +284,7 @@ const heroStyles = `
 .sh-title__w--3 {
   font-size: clamp(2.8rem, 7vw, 5.5rem);
   font-weight: 500;
-  color: #4B3425;
+  color: #35281F; /* Darker for better contrast */
   letter-spacing: -0.02em;
   padding-left: clamp(0.5rem, 2vw, 1.5rem);
   animation: sh-up 1.5s cubic-bezier(0.16, 1, 0.3, 1) 0.9s both;
@@ -307,7 +313,7 @@ const heroStyles = `
 .sh-subtitle {
   font-family: 'DM Sans', sans-serif;
   font-size: clamp(0.9rem, 1.4vw, 1.05rem);
-  color: #5A5148;
+  color: #3C332C; /* Darker for contrast */
   line-height: 1.6;
   max-width: 500px;
   margin: 0;
@@ -380,7 +386,7 @@ const heroStyles = `
   letter-spacing: 0.03em;
   text-decoration: none;
   background: rgba(247,242,234,0.6);
-  color: #5A5148;
+  color: #35281F; /* Darker text for contrast */
   border: 1px solid rgba(216,204,190,0.6);
   cursor: pointer;
   transition: all 0.6s ease;
@@ -612,8 +618,8 @@ export default function HeroSanctuary({
     titleHighlight,
     titleSuffix,
     subtitle,
-    ctaText,
-    secondaryCtaText,
+    ctaText = 'Book Now',
+    secondaryCtaText = 'Learn More',
 }: HeroSanctuaryProps) {
     return (
         <>
@@ -670,12 +676,12 @@ export default function HeroSanctuary({
 
                         {/* CTAs */}
                         <div className="sh-ctas">
-                            <Link href="/booking" className="sh-cta sh-cta--clay">
+                            <a href="/booking" className="sh-cta sh-cta--clay">
                                 {ctaText}
-                            </Link>
-                            <Link href="/services" className="sh-cta sh-cta--paper">
+                            </a>
+                            <a href="/services" className="sh-cta sh-cta--paper">
                                 {secondaryCtaText}
-                            </Link>
+                            </a>
                         </div>
                     </div>
 
@@ -713,3 +719,6 @@ export default function HeroSanctuary({
         </>
     );
 }
+
+// Defaults are already provided via function parameters; remove redundant defaultProps
+
